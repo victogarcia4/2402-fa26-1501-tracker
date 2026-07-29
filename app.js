@@ -38,32 +38,32 @@ const activities = [
   // Week 7
   { id: "2402-1501-w7-lec1", date: "2026-10-05", week: 7, type: "class", title: "Chapter 19: Respiration Continued", detail: "Lecture class" },
   { id: "2402-1501-w7-lab1", date: "2026-10-05", week: 7, type: "class", title: "Ex 10: Breathing, Respiratory Volume and Spirometry", detail: "Lab activity" },
-  { id: "2402-1501-w7-lec2", date: "2026-10-07", week: 7, type: "class", title: "Chapter 20: Renal System", detail: "Lecture class" },
+  { id: "2402-1501-w7-lec2", date: "2026-10-07", week: 7, type: "class", title: "Chapter 17: Digestive System", detail: "Lecture class" },
   { id: "2402-1501-w7-lab2", date: "2026-10-07", week: 7, type: "class", title: "Ex 11: Kidney Structure", detail: "Lab activity" },
 
   // Week 8
   { id: "2402-1501-le2", date: "2026-10-12", week: 8, type: "lecture-exam", title: "Lecture Exam 2 (LE2)", detail: "Covers Chapters 16 and 19 (Exam window: 10/11 - 10/12)" },
   { id: "2402-1501-nlm2", date: "2026-10-12", dueTime: "23:59", week: 8, type: "notebook", title: "LE2 (Ch 16, 19) - Notebook LM2", detail: "Notebook LM submission due with LE2" },
-  { id: "2402-1501-w8-lec1", date: "2026-10-12", week: 8, type: "class", title: "Chapter 20: Renal System Continued", detail: "Lecture class" },
+  { id: "2402-1501-w8-lec1", date: "2026-10-12", week: 8, type: "class", title: "Chapter 17: Digestive System Continued", detail: "Lecture class" },
   { id: "2402-1501-w8-lab1", date: "2026-10-12", week: 8, type: "class", title: "Ex 11: Kidney Structure Continued", detail: "Lab activity" },
-  { id: "2402-1501-w8-lec2", date: "2026-10-14", week: 8, type: "class", title: "Chapter 21: Fluid Balance", detail: "Lecture class" },
+  { id: "2402-1501-w8-lec2", date: "2026-10-14", week: 8, type: "class", title: "Chapter 18: Nutrition", detail: "Lecture class" },
   { id: "2402-1501-w8-lab2", date: "2026-10-14", week: 8, type: "class", title: "Ex 12: Urinalysis", detail: "Lab activity" },
 
   // Week 9
-  { id: "2402-1501-w9-lec1", date: "2026-10-19", week: 9, type: "class", title: "Chapter 21: Fluid Balance Continued", detail: "Lecture class" },
+  { id: "2402-1501-w9-lec1", date: "2026-10-19", week: 9, type: "class", title: "Chapter 18: Nutrition Continued", detail: "Lecture class" },
   { id: "2402-1501-w9-lab1", date: "2026-10-19", week: 9, type: "class", title: "Ex 13: Water and Electrolyte Lab", detail: "Lab activity" },
   { id: "2402-1501-le3", date: "2026-10-21", week: 9, type: "lecture-exam", title: "Lecture Exam 3 (LE3)", detail: "Covers Chapters 17 and 18 (Exam window: 10/20 - 10/21)" },
   { id: "2402-1501-nlm3", date: "2026-10-21", dueTime: "23:59", week: 9, type: "notebook", title: "LE3 (Ch 17, 18) - Notebook LM3", detail: "Notebook LM submission due with LE3" },
-  { id: "2402-1501-w9-lec2", date: "2026-10-21", week: 9, type: "class", title: "Chapter 17: Digestive System", detail: "Lecture class" },
+  { id: "2402-1501-w9-lec2", date: "2026-10-21", week: 9, type: "class", title: "Chapter 20: Urinary System", detail: "Lecture class" },
 
   // Week 10
   { id: "2402-1501-lp2", date: "2026-10-26", week: 10, type: "lab-exam", title: "Lab Practical 2 (LP2)", detail: "Covers Lab Exercises 8 through 13 (Exam window: 10/25 - 10/26)" },
-  { id: "2402-1501-w10-lec1", date: "2026-10-26", week: 10, type: "class", title: "Chapter 17: Digestive System Continued", detail: "Lecture class" },
-  { id: "2402-1501-w10-lec2", date: "2026-10-28", week: 10, type: "class", title: "Chapter 18: Nutrition", detail: "Lecture class" },
+  { id: "2402-1501-w10-lec1", date: "2026-10-26", week: 10, type: "class", title: "Chapter 20: Urinary System Continued", detail: "Lecture class" },
+  { id: "2402-1501-w10-lec2", date: "2026-10-28", week: 10, type: "class", title: "Chapter 21: Fluid Balance", detail: "Lecture class" },
   { id: "2402-1501-w10-lab2", date: "2026-10-28", week: 10, type: "class", title: "Ex 14: Organs of Digestive System", detail: "Lab activity" },
 
   // Week 11
-  { id: "2402-1501-w11-lec1", date: "2026-11-02", week: 11, type: "class", title: "Chapter 18: Nutrition Continued", detail: "Lecture class" },
+  { id: "2402-1501-w11-lec1", date: "2026-11-02", week: 11, type: "class", title: "Chapter 21: Fluid Balance Continued", detail: "Lecture class" },
   { id: "2402-1501-w11-lab1", date: "2026-11-02", week: 11, type: "class", title: "Ex 14: Digestive Tract, Histology", detail: "Lab activity" },
   { id: "2402-1501-le4", date: "2026-11-04", week: 11, type: "lecture-exam", title: "Lecture Exam 4 (LE4)", detail: "Covers Chapters 20 and 21 (Exam window: 11/3 - 11/4)" },
   { id: "2402-1501-nlm4", date: "2026-11-04", dueTime: "23:59", week: 11, type: "notebook", title: "LE4 (Ch 20, 21) - Notebook LM4", detail: "Notebook LM submission due with LE4" },
